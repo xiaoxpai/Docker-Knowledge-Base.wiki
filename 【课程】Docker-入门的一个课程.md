@@ -3,6 +3,10 @@
 课程目录
 
 ### 01章节
+
+1. 简单介绍了什么是Docker
+2. 详细解释了`Image` 和`Container` # 之间的关系
+
 ### 02章节
 
 1. 详细解释了`docker run container_id` 命令幕后工作原理 
